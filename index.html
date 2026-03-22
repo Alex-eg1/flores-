@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi corazón de melón ❤️🌻</title>
+    <style>
+        body { background-color: #111; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; margin: 0; overflow: hidden; font-family: 'Arial', sans-serif; color: white; }
+        .flower-container { position: relative; height: 300px; width: 200px; display: flex; justify-content: center; }
+        .stem { width: 10px; height: 200px; background: #2e7d32; position: absolute; bottom: 0; border-radius: 5px; }
+        .flower { position: absolute; top: 0; animation: bloom 2s ease-out; }
+        .petal { position: absolute; background: #ffd700; width: 50px; height: 80px; border-radius: 50% 50% 10% 10%; transform-origin: bottom center; border: 1px solid #fbc02d; box-shadow: 0 0 20px rgba(255, 215, 0, 0.5); }
+        /* Pétalos */
+        .p1 { transform: rotate(0deg); } .p2 { transform: rotate(45deg); } .p3 { transform: rotate(90deg); } 
+        .p4 { transform: rotate(135deg); } .p5 { transform: rotate(180deg); } .p6 { transform: rotate(225deg); } 
+        .p7 { transform: rotate(270deg); } .p8 { transform: rotate(315deg); }
+        .center { position: absolute; background: #3e2723; width: 50px; height: 50px; border-radius: 50%; top: 55px; left: 0px; z-index: 10; border: 2px solid #271a15; }
+        @keyframes bloom { 0% { transform: scale(0) rotate(-45deg); opacity: 0; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+        h1 { margin-top: 50px; font-size: 1.5rem; text-align: center; animation: fadeIn 4s; color: #ffeb3b; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+    <div class="flower-container">
+        <div class="stem"></div>
+        <div class="flower">
+            <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+            <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+            <div class="petal p7"></div><div class="petal p8"></div>
+            <div class="center"></div>
+        </div>
+    </div>
+    <h1>¡Feliz 21 de marzo! 🌻<br>Un detalle especial para ti.</h1>
+</body>
+</html>
